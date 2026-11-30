@@ -30,7 +30,7 @@ jobs:
           base_indepth: yes
           config_octicon: yes
           config_timezone: Etc/GMT-8
-          plugin_habits: yes
+          plugin_habits: no
           plugin_habits_charts_type: classic
           plugin_habits_days: 14
           plugin_habits_facts: yes
